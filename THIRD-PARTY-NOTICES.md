@@ -664,7 +664,7 @@ win32u-session-modes: "A saved screen size is remembered" is by thebcd69 (BCD 0.
 
 d3d12-zero-clear: "Direct3D 12 pictures are cleared to black through any view" is by thebcd69 (BCD 0.1.1024, GPL-3.0-only; additional terms are in LICENSE-BCD.md), modified for Madeira on 2026-12-24.
 
-dxmt-swap-retry-bgra8: "LEGO City Undercover gets a normal window buffer" is by thebcd69 (BCD 0.1.1024, GPL-3.0-only; additional terms are in LICENSE-BCD.md), modified for Madeira on 2026-12-24.
+dxmt-swap-retry-bgra8: "LEGO City Undercover gets a normal window buffer" is by thebcd69 (BCD 0.1.1024, GPL-3.0-only; additional terms are in LICENSE-BCD.md), modified for Madeira on 2026-12-24 and 2026-12-27.
 
 dxmt-d9-indexed-vertex-range: "Resident Evil 4 (2005): far less data copied per draw" is by thebcd69 (BCD 0.1.1024, GPL-3.0-only; additional terms are in LICENSE-BCD.md), modified for Madeira on 2026-12-24.
 

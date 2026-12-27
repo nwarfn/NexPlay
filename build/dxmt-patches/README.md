@@ -119,6 +119,8 @@ patches onto it (or drop a patch the new pin already covers).
 
 0095 dxmt-swap-retry-bgra8 (LEGO City Undercover gets a normal window buffer; env.MADEIRA_SWAP_RETRY_BGRA8; from BCD by thebcd69, GPL-3.0; source: fix dxmt-swap-retry-bgra8/README.md)
 
+0114 dxmt-swap-retry-before-refusal (the retry of 0095 never ran: CreateSwapChain refuses an unknown format before the chain is made, so LEGO City Undercover got no chain and stopped at +0x4441b5; the retry now sits at that refusal, and a refused format is logged; needs 0095; not in the pinned commit, apply.sh adds it; not tried on a device yet; checked by tests/host/check-dxmt-swap-retry.py)
+
 0096 dxmt-d9-indexed-vertex-range (Resident Evil 4 (2005): far less data copied per draw; env.DXMT_D9_VB_RANGE_INDEXED; from BCD by thebcd69, GPL-3.0; source: fix dxmt-d9-indexed-vertex-range/README.md)
 
 0097 pause-game (the in-game menu's Pause holds the game at its next picture; env.MADEIRA_PAUSE_GAME; the idea is from BCD by thebcd69; source: fix pause-game/README.md)
